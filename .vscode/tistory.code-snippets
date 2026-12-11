@@ -1,0 +1,734 @@
+{
+  "티스토리 title": {
+    "scope": "html",
+    "prefix": "tskin-title",
+    "body": "[##_title_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 image": {
+    "scope": "html",
+    "prefix": "tskin-image",
+    "body": "[##_image_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 blog_image": {
+    "scope": "html",
+    "prefix": "tskin-blog_image",
+    "body": "[##_blog_image_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 desc": {
+    "scope": "html",
+    "prefix": "tskin-desc",
+    "body": "[##_desc_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 blogger": {
+    "scope": "html",
+    "prefix": "tskin-blogger",
+    "body": "[##_blogger_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 blog_link": {
+    "scope": "html",
+    "prefix": "tskin-blog_link",
+    "body": "[##_blog_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 rss_url": {
+    "scope": "html",
+    "prefix": "tskin-rss_url",
+    "body": "[##_rss_url_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 taglog_link": {
+    "scope": "html",
+    "prefix": "tskin-taglog_link",
+    "body": "[##_taglog_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 guestbook_link": {
+    "scope": "html",
+    "prefix": "tskin-guestbook_link",
+    "body": "[##_guestbook_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 page_title": {
+    "scope": "html",
+    "prefix": "tskin-page_title",
+    "body": "[##_page_title_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 blog_menu": {
+    "scope": "html",
+    "prefix": "tskin-blog_menu",
+    "body": "[##_blog_menu_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 body_id": {
+    "scope": "html",
+    "prefix": "tskin-body_id",
+    "body": "[##_body_id_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 s_t3": {
+    "scope": "html",
+    "prefix": "s_t3",
+    "body": [
+      "<s_t3>",
+      "\t$0",
+      "</s_t3>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 revenue_list_upper": {
+    "scope": "html",
+    "prefix": "tskin-revenue_list_upper",
+    "body": "[##_revenue_list_upper_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 revenue_list_lower": {
+    "scope": "html",
+    "prefix": "tskin-revenue_list_lower",
+    "body": "[##_revenue_list_lower_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/global.html"
+  },
+  "티스토리 tag_link": {
+    "scope": "html",
+    "prefix": "tskin-tag_link",
+    "body": "[##_tag_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/tag.html"
+  },
+  "티스토리 tag_class": {
+    "scope": "html",
+    "prefix": "tskin-tag_class",
+    "body": "[##_tag_class_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/tag.html"
+  },
+  "티스토리 tag_name": {
+    "scope": "html",
+    "prefix": "tskin-tag_name",
+    "body": "[##_tag_name_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/tag.html"
+  },
+  "티스토리 s_tag": {
+    "scope": "html",
+    "prefix": "s_tag",
+    "body": [
+      "<s_tag>",
+      "\t$0",
+      "</s_tag>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/tag.html"
+  },
+  "티스토리 s_tag_rep": {
+    "scope": "html",
+    "prefix": "s_tag_rep",
+    "body": [
+      "<s_tag_rep>",
+      "\t$0",
+      "</s_tag_rep>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/tag.html"
+  },
+  "티스토리 list_conform": {
+    "scope": "html",
+    "prefix": "tskin-list_conform",
+    "body": "[##_list_conform_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_count": {
+    "scope": "html",
+    "prefix": "tskin-list_count",
+    "body": "[##_list_count_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_description": {
+    "scope": "html",
+    "prefix": "tskin-list_description",
+    "body": "[##_list_description_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_style": {
+    "scope": "html",
+    "prefix": "tskin-list_style",
+    "body": "[##_list_style_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_image": {
+    "scope": "html",
+    "prefix": "tskin-list_image",
+    "body": "[##_list_image_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_link": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_link",
+    "body": "[##_list_rep_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_regdate": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_regdate",
+    "body": "[##_list_rep_regdate_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_date_year": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_date_year",
+    "body": "[##_list_rep_date_year_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_date_month": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_date_month",
+    "body": "[##_list_rep_date_month_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_date_day": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_date_day",
+    "body": "[##_list_rep_date_day_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_date_hour": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_date_hour",
+    "body": "[##_list_rep_date_hour_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_date_minute": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_date_minute",
+    "body": "[##_list_rep_date_minute_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_date_second": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_date_second",
+    "body": "[##_list_rep_date_second_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_title": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_title",
+    "body": "[##_list_rep_title_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_title_text": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_title_text",
+    "body": "[##_list_rep_title_text_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_category": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_category",
+    "body": "[##_list_rep_category_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_category_link": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_category_link",
+    "body": "[##_list_rep_category_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_rp_cnt": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_rp_cnt",
+    "body": "[##_list_rep_rp_cnt_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_author": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_author",
+    "body": "[##_list_rep_author_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_summary": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_summary",
+    "body": "[##_list_rep_summary_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_thumbnail_url": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_thumbnail_url",
+    "body": "[##_list_rep_thumbnail_url_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 list_rep_thumbnail": {
+    "scope": "html",
+    "prefix": "tskin-list_rep_thumbnail",
+    "body": "[##_list_rep_thumbnail_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 s_list": {
+    "scope": "html",
+    "prefix": "s_list",
+    "body": [
+      "<s_list>",
+      "\t$0",
+      "</s_list>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 s_list_image": {
+    "scope": "html",
+    "prefix": "s_list_image",
+    "body": [
+      "<s_list_image>",
+      "\t$0",
+      "</s_list_image>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 s_list_empty": {
+    "scope": "html",
+    "prefix": "s_list_empty",
+    "body": [
+      "<s_list_empty>",
+      "\t$0",
+      "</s_list_empty>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 s_list_rep": {
+    "scope": "html",
+    "prefix": "s_list_rep",
+    "body": [
+      "<s_list_rep>",
+      "\t$0",
+      "</s_list_rep>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 s_list_rep_thumbnail": {
+    "scope": "html",
+    "prefix": "s_list_rep_thumbnail",
+    "body": [
+      "<s_list_rep_thumbnail>",
+      "\t$0",
+      "</s_list_rep_thumbnail>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/list/list.html"
+  },
+  "티스토리 article_rep_link": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_link",
+    "body": "[##_article_rep_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_title": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_title",
+    "body": "[##_article_rep_title_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_category_link": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_category_link",
+    "body": "[##_article_rep_category_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_category": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_category",
+    "body": "[##_article_rep_category_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_date": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_date",
+    "body": "[##_article_rep_date_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_simple_date": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_simple_date",
+    "body": "[##_article_rep_simple_date_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_date_year": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_date_year",
+    "body": "[##_article_rep_date_year_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_date_month": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_date_month",
+    "body": "[##_article_rep_date_month_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_date_day": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_date_day",
+    "body": "[##_article_rep_date_day_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_date_hour": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_date_hour",
+    "body": "[##_article_rep_date_hour_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_date_minute": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_date_minute",
+    "body": "[##_article_rep_date_minute_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_date_second": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_date_second",
+    "body": "[##_article_rep_date_second_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_author": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_author",
+    "body": "[##_article_rep_author_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_desc": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_desc",
+    "body": "[##_article_rep_desc_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_thumbnail_url": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_thumbnail_url",
+    "body": "[##_article_rep_thumbnail_url_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_thumbnail_raw_url": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_thumbnail_raw_url",
+    "body": "[##_article_rep_thumbnail_raw_url_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_rp_link": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_rp_link",
+    "body": "[##_article_rep_rp_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_rp_cnt": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_rp_cnt",
+    "body": "[##_article_rep_rp_cnt_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_rep_summary": {
+    "scope": "html",
+    "prefix": "tskin-article_rep_summary",
+    "body": "[##_article_rep_summary_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_ad_m_link": {
+    "scope": "html",
+    "prefix": "tskin-s_ad_m_link",
+    "body": "[##_s_ad_m_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_ad_m_onclick": {
+    "scope": "html",
+    "prefix": "tskin-s_ad_m_onclick",
+    "body": "[##_s_ad_m_onclick_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_ad_s1_label": {
+    "scope": "html",
+    "prefix": "tskin-s_ad_s1_label",
+    "body": "[##_s_ad_s1_label_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_ad_s2_onclick": {
+    "scope": "html",
+    "prefix": "tskin-s_ad_s2_onclick",
+    "body": "[##_s_ad_s2_onclick_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_ad_s2_label": {
+    "scope": "html",
+    "prefix": "tskin-s_ad_s2_label",
+    "body": "[##_s_ad_s2_label_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_ad_t_onclick": {
+    "scope": "html",
+    "prefix": "tskin-s_ad_t_onclick",
+    "body": "[##_s_ad_t_onclick_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_ad_d_onclick": {
+    "scope": "html",
+    "prefix": "tskin-s_ad_d_onclick",
+    "body": "[##_s_ad_d_onclick_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 tag_label_rep": {
+    "scope": "html",
+    "prefix": "tskin-tag_label_rep",
+    "body": "[##_tag_label_rep_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_related_rep_type": {
+    "scope": "html",
+    "prefix": "tskin-article_related_rep_type",
+    "body": "[##_article_related_rep_type_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_related_rep_link": {
+    "scope": "html",
+    "prefix": "tskin-article_related_rep_link",
+    "body": "[##_article_related_rep_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_related_rep_title": {
+    "scope": "html",
+    "prefix": "tskin-article_related_rep_title",
+    "body": "[##_article_related_rep_title_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_related_rep_date": {
+    "scope": "html",
+    "prefix": "tskin-article_related_rep_date",
+    "body": "[##_article_related_rep_date_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_related_rep_thumbnail_link": {
+    "scope": "html",
+    "prefix": "tskin-article_related_rep_thumbnail_link",
+    "body": "[##_article_related_rep_thumbnail_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_prev_type": {
+    "scope": "html",
+    "prefix": "tskin-article_prev_type",
+    "body": "[##_article_prev_type_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_prev_link": {
+    "scope": "html",
+    "prefix": "tskin-article_prev_link",
+    "body": "[##_article_prev_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_prev_title": {
+    "scope": "html",
+    "prefix": "tskin-article_prev_title",
+    "body": "[##_article_prev_title_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_prev_date": {
+    "scope": "html",
+    "prefix": "tskin-article_prev_date",
+    "body": "[##_article_prev_date_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_prev_thumbnail_link": {
+    "scope": "html",
+    "prefix": "tskin-article_prev_thumbnail_link",
+    "body": "[##_article_prev_thumbnail_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_next_type": {
+    "scope": "html",
+    "prefix": "tskin-article_next_type",
+    "body": "[##_article_next_type_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_next_link": {
+    "scope": "html",
+    "prefix": "tskin-article_next_link",
+    "body": "[##_article_next_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_next_title": {
+    "scope": "html",
+    "prefix": "tskin-article_next_title",
+    "body": "[##_article_next_title_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_next_date": {
+    "scope": "html",
+    "prefix": "tskin-article_next_date",
+    "body": "[##_article_next_date_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 article_next_thumbnail_link": {
+    "scope": "html",
+    "prefix": "tskin-article_next_thumbnail_link",
+    "body": "[##_article_next_thumbnail_link_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_article_rep": {
+    "scope": "html",
+    "prefix": "s_article_rep",
+    "body": [
+      "<s_article_rep>",
+      "\t$0",
+      "</s_article_rep>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_article_rep_thumbnail": {
+    "scope": "html",
+    "prefix": "s_article_rep_thumbnail",
+    "body": [
+      "<s_article_rep_thumbnail>",
+      "\t$0",
+      "</s_article_rep_thumbnail>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_rp_count": {
+    "scope": "html",
+    "prefix": "s_rp_count",
+    "body": [
+      "<s_rp_count>",
+      "\t$0",
+      "</s_rp_count>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_ad_div": {
+    "scope": "html",
+    "prefix": "s_ad_div",
+    "body": [
+      "<s_ad_div>",
+      "\t$0",
+      "</s_ad_div>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_tag_label": {
+    "scope": "html",
+    "prefix": "s_tag_label",
+    "body": [
+      "<s_tag_label>",
+      "\t$0",
+      "</s_tag_label>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_permalink_article_rep": {
+    "scope": "html",
+    "prefix": "s_permalink_article_rep",
+    "body": [
+      "<s_permalink_article_rep>",
+      "\t$0",
+      "</s_permalink_article_rep>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_index_article_rep": {
+    "scope": "html",
+    "prefix": "s_index_article_rep",
+    "body": [
+      "<s_index_article_rep>",
+      "\t$0",
+      "</s_index_article_rep>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_article_related": {
+    "scope": "html",
+    "prefix": "s_article_related",
+    "body": [
+      "<s_article_related>",
+      "\t$0",
+      "</s_article_related>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_article_related_rep": {
+    "scope": "html",
+    "prefix": "s_article_related_rep",
+    "body": [
+      "<s_article_related_rep>",
+      "\t$0",
+      "</s_article_related_rep>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_article_related_rep_thumbnail": {
+    "scope": "html",
+    "prefix": "s_article_related_rep_thumbnail",
+    "body": [
+      "<s_article_related_rep_thumbnail>",
+      "\t$0",
+      "</s_article_related_rep_thumbnail>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_article_prev": {
+    "scope": "html",
+    "prefix": "s_article_prev",
+    "body": [
+      "<s_article_prev>",
+      "\t$0",
+      "</s_article_prev>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_article_prev_thumbnail": {
+    "scope": "html",
+    "prefix": "s_article_prev_thumbnail",
+    "body": [
+      "<s_article_prev_thumbnail>",
+      "\t$0",
+      "</s_article_prev_thumbnail>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_article_next": {
+    "scope": "html",
+    "prefix": "s_article_next",
+    "body": [
+      "<s_article_next>",
+      "\t$0",
+      "</s_article_next>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 s_article_next_thumbnail": {
+    "scope": "html",
+    "prefix": "s_article_next_thumbnail",
+    "body": [
+      "<s_article_next_thumbnail>",
+      "\t$0",
+      "</s_article_next_thumbnail>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/contents/post.html"
+  },
+  "티스토리 스킨 옵션 값": {
+    "scope": "html",
+    "prefix": "tskin-var",
+    "body": "[##_var_${1:option-name}_##]",
+    "description": "https://tistory.github.io/document-tistory-skin/common/variable.html"
+  },
+  "티스토리 s_if_var": {
+    "scope": "html",
+    "prefix": "s_if_var",
+    "body": [
+      "<s_if_var_${1:option-name}>",
+      "\t$0",
+      "</s_if_var_${1:option-name}>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/common/variable.html"
+  },
+  "티스토리 s_not_var": {
+    "scope": "html",
+    "prefix": "s_not_var",
+    "body": [
+      "<s_not_var_${1:option-name}>",
+      "\t$0",
+      "</s_not_var_${1:option-name}>"
+    ],
+    "description": "https://tistory.github.io/document-tistory-skin/common/variable.html"
+  }
+}

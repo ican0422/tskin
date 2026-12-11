@@ -1,0 +1,15 @@
+{
+  "values": {
+    "title": "느린 기록",
+    "blog_link": "#top",
+    "list_conform": "전체 글"
+  },
+  "list": [
+    { "list_rep_link": "#walk", "list_rep_title_text": "해가 낮게 걸린 골목" },
+    { "list_rep_link": "#work", "list_rep_title_text": "책상 위의 초안" }
+  ],
+  "tags": [
+    { "tag_link": "#walk", "tag_name": "산책" },
+    { "tag_link": "#work", "tag_name": "작업 노트" }
+  ]
+}

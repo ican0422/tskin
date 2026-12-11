@@ -1,0 +1,33 @@
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  padding-block: 1.25rem;
+}
+
+.site-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  color: var(--text);
+  font-size: 1.125rem;
+  font-weight: 750;
+  overflow-wrap: anywhere;
+  text-decoration: none;
+}
+
+.site-name svg {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+.site-header nav a {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-header nav a:hover {
+  color: var(--accent);
+}

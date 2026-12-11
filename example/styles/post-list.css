@@ -1,0 +1,25 @@
+.post-list {
+  padding: 0;
+  list-style: none;
+}
+
+.post-list a {
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: var(--surface);
+  overflow-wrap: anywhere;
+}
+
+.post-list {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.post-list a {
+  display: block;
+}
+
+.post-list a:hover {
+  border-color: var(--accent);
+}

@@ -1,0 +1,84 @@
+.intro {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  align-items: center;
+  overflow: hidden;
+  min-height: 20rem;
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  border: 1px solid var(--line);
+  border-radius: 1.5rem;
+  background: radial-gradient(ellipse at 95% 0%, #153a46, transparent 65%), var(--surface);
+}
+
+.intro h1 {
+  max-width: 12ch;
+  margin: 0;
+  font-size: clamp(2.2rem, 6vw, 4.5rem);
+  line-height: 1.13;
+  letter-spacing: -0.055em;
+  word-break: keep-all;
+}
+
+.intro h1 em {
+  display: block;
+  color: var(--accent);
+  font-style: normal;
+}
+
+.intro p {
+  max-width: 29ch;
+  margin: 1.25rem 0 1.6rem;
+  color: var(--muted);
+  word-break: keep-all;
+}
+
+.intro-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  padding-inline: 1rem;
+  border-radius: 0.65rem;
+  color: #0c252e;
+  background: var(--accent);
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.intro-link:hover {
+  background: #a3f2f3;
+}
+
+.intro-art {
+  position: relative;
+  width: min(100%, 20rem);
+  aspect-ratio: 1;
+  justify-self: end;
+  align-self: center;
+  transform: rotate(-19deg);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 82% 50%, #76e7e9 0 2.4%, transparent 2.7%),
+    radial-gradient(circle at 50% 18%, #ffe7a9 0 2%, transparent 2.3%),
+    radial-gradient(circle at 18% 50%, #76e7e9 0 1.5%, transparent 1.8%),
+    radial-gradient(circle, #b3ffff 0 3%, #459ca9 3.5%, transparent 18%),
+    repeating-radial-gradient(circle, #57b7bf66 0 1px, transparent 2px 13%);
+}
+
+@media (max-width: 38rem) {
+  .intro {
+    grid-template-columns: 1fr;
+    min-height: 17rem;
+  }
+
+  .intro-art {
+    position: absolute;
+    z-index: -1;
+    inset-inline-end: -4.5rem;
+    inset-block-start: -3rem;
+    width: 13rem;
+    opacity: 0.32;
+  }
+}

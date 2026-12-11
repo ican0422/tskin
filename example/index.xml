@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<skin>
+  <information>
+    <name>느린 기록</name>
+    <version>0.1.0</version>
+    <description>컴포넌트 조합과 태그 치환자를 보여 주는 예제 스킨</description>
+  </information>
+  <author>
+    <name>tskin</name>
+  </author>
+  <default>
+    <entriesOnPage>5</entriesOnPage>
+    <entriesOnList>5</entriesOnList>
+    <contentWidth>720</contentWidth>
+  </default>
+</skin>
