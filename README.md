@@ -1,9 +1,6 @@
 # tskin
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tskin-logo-dark.png">
-  <img src="./assets/tskin-logo-light.png" alt="tskin">
-</picture>
+![tskin](./assets/tskin-logo-light.png#gh-dark-mode-only)![tskin](./assets/tskin-logo-dark.png#gh-light-mode-only)
 
 **티스토리 스킨 개발을 위한 프레임워크**
 
