@@ -1,5 +1,10 @@
 # tskin
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tskin-logo-dark.png">
+  <img src="./assets/tskin-logo-light.png" alt="tskin">
+</picture>
+
 **티스토리 스킨 개발을 위한 프레임워크**
 
 tskin은 티스토리 스킨을 로컬 환경에서 개발하고, 미리 보고, 검증할 수 있도록 제작된 프레임워크입니다.
